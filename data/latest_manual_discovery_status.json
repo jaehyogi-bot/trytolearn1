@@ -1,10 +1,10 @@
 {
-  "snapshot_kst": "2026-11-27T19:04:04+09:00",
+  "snapshot_kst": "2026-11-30T18:45:55+09:00",
   "mode": "manual",
-  "market_date": "20261127",
+  "market_date": "20261130",
   "registered_universe_count": 63,
-  "market_rank_candidate_count": 28,
-  "pending_review_count": 26,
+  "market_rank_candidate_count": 29,
+  "pending_review_count": 28,
   "discovery_errors": [],
   "method": [
     "KRX volume increase rank",
