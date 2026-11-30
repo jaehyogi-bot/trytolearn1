@@ -1,7 +1,7 @@
 {
-  "snapshot_kst": "2026-11-07T00:04:53+09:00",
+  "snapshot_kst": "2026-12-01T06:04:36+09:00",
   "mode": "close",
-  "market_date": "20261107",
+  "market_date": "20261201",
   "source": "naver_mobile_fallback",
   "universe_count": 63,
   "success_count": 63,
