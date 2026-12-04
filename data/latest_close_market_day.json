@@ -1,7 +1,7 @@
 {
-  "snapshot_kst": "2026-12-03T18:52:24+09:00",
+  "snapshot_kst": "2026-12-05T00:51:26+09:00",
   "mode": "close",
-  "today": "20261203",
-  "latest_market_date": "20261203",
-  "state": "open"
+  "today": "20261205",
+  "latest_market_date": "20261204",
+  "state": "closed"
 }
