@@ -1,9 +1,9 @@
 {
-  "snapshot_kst": "2026-12-08T21:18:21+09:00",
+  "snapshot_kst": "2026-12-09T21:36:31+09:00",
   "mode": "manual",
-  "market_date": "20261208",
+  "market_date": "20261209",
   "registered_universe_count": 63,
-  "market_rank_candidate_count": 26,
+  "market_rank_candidate_count": 25,
   "pending_review_count": 25,
   "discovery_errors": [],
   "method": [
