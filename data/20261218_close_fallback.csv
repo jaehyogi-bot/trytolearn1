@@ -1,0 +1,64 @@
+﻿snapshot_kst,mode,market_date,name,code,group,source,price,change_pct,volume,turnover_value_raw,market_cap_est_won,fallback_note
+2026-12-18T00:21:55+09:00,close,20261218,원익IPS,240810,전공정 장비,naver_mobile_fallback,79400.0,11.52,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,주성엔지니어링,036930,전공정 장비,naver_mobile_fallback,156600.0,4.82,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,유진테크,084370,전공정 장비,naver_mobile_fallback,80400.0,8.06,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,테스,095610,전공정 장비,naver_mobile_fallback,102100.0,15.37,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,피에스케이,319660,전공정 장비,naver_mobile_fallback,94600.0,11.43,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,HPSP,403870,전공정 장비,naver_mobile_fallback,44300.0,5.85,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,케이씨텍,281820,전공정 장비,naver_mobile_fallback,115600.0,6.15,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,GST,083450,전공정 장비,naver_mobile_fallback,46750.0,1.63,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,엘오티베큠,083310,전공정 장비,naver_mobile_fallback,8930.0,2.64,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,에스티아이,039440,전공정 장비,naver_mobile_fallback,21450.0,4.13,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,넥스틴,348210,테스트·검사·인터페이스,naver_mobile_fallback,23000.0,2.91,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,한미반도체,042700,후공정·패키징,naver_mobile_fallback,180500.0,5.37,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,피에스케이홀딩스,031980,후공정·패키징,naver_mobile_fallback,141700.0,7.76,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,이오테크닉스,039030,후공정·패키징,naver_mobile_fallback,321000.0,7.72,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,테크윙,089030,후공정·패키징,naver_mobile_fallback,33700.0,6.14,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,엑시콘,092870,테스트·검사·인터페이스,naver_mobile_fallback,71700.0,12.74,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,하나마이크론,067310,후공정·패키징,naver_mobile_fallback,25100.0,7.73,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,두산테스나,131970,후공정·패키징,naver_mobile_fallback,71000.0,5.97,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,SFA반도체,036540,후공정·패키징,naver_mobile_fallback,10000.0,3.63,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,네패스,033640,후공정·패키징,naver_mobile_fallback,18950.0,5.04,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,ISC,095340,테스트·검사·인터페이스,naver_mobile_fallback,121800.0,6.56,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,리노공업,058470,테스트·검사·인터페이스,naver_mobile_fallback,56100.0,6.25,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,티에스이,131290,테스트·검사·인터페이스,naver_mobile_fallback,189300.0,4.3,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,기가비스,420770,테스트·검사·인터페이스,naver_mobile_fallback,93400.0,6.5,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,인텍플러스,064290,테스트·검사·인터페이스,naver_mobile_fallback,45100.0,7.51,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,오킨스전자,080580,테스트·검사·인터페이스,naver_mobile_fallback,15210.0,6.74,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,마이크로컨텍솔,098120,테스트·검사·인터페이스,naver_mobile_fallback,36500.0,2.24,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,티씨케이,064760,공정부품·소모품,naver_mobile_fallback,185400.0,8.61,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,원익QnC,074600,공정부품·소모품,naver_mobile_fallback,26750.0,5.73,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,하나머티리얼즈,166090,공정부품·소모품,naver_mobile_fallback,44800.0,6.92,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,코미코,183300,공정부품·소모품,naver_mobile_fallback,17050.0,9.22,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,월덱스,101160,공정부품·소모품,naver_mobile_fallback,24950.0,0.4,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,한솔아이원스,114810,공정부품·소모품,naver_mobile_fallback,8690.0,5.59,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,비씨엔씨,146320,공정부품·소모품,naver_mobile_fallback,7760.0,1.84,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,솔브레인,357780,소재·케미컬,naver_mobile_fallback,247000.0,3.56,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,동진쎄미켐,005290,소재·케미컬,naver_mobile_fallback,35950.0,3.45,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,이엔에프테크놀로지,102710,소재·케미컬,naver_mobile_fallback,42100.0,3.57,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,원익머트리얼즈,104830,소재·케미컬,naver_mobile_fallback,33650.0,4.02,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,한솔케미칼,014680,소재·케미컬,naver_mobile_fallback,194600.0,1.73,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,디엔에프,092070,소재·케미컬,naver_mobile_fallback,10380.0,-0.95,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,레이크머티리얼즈,281740,소재·케미컬,naver_mobile_fallback,14050.0,0.72,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,심텍,222800,기판·PCB,naver_mobile_fallback,111900.0,6.88,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,대덕전자,353200,기판·PCB,naver_mobile_fallback,86800.0,3.46,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,이수페타시스,007660,기판·PCB,naver_mobile_fallback,79300.0,3.52,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,티엘비,356860,기판·PCB,naver_mobile_fallback,45900.0,3.49,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,코리아써키트,007810,기판·PCB,naver_mobile_fallback,78400.0,4.26,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,해성디에스,195870,기판·PCB,naver_mobile_fallback,48900.0,4.49,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,와이씨,232140,테스트·검사·인터페이스,naver_mobile_fallback,17220.0,8.71,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,디아이,003160,테스트·검사·인터페이스,naver_mobile_fallback,31800.0,1.6,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,에이팩트,200470,후공정·패키징,naver_mobile_fallback,5910.0,3.68,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,네패스아크,330860,후공정·패키징,naver_mobile_fallback,17550.0,4.59,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,LB세미콘,061970,후공정·패키징,naver_mobile_fallback,2225.0,2.53,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,티에프이,425420,테스트·검사·인터페이스,naver_mobile_fallback,61000.0,4.1,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,프로텍,053610,후공정·패키징,naver_mobile_fallback,82000.0,13.89,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,유니셈,036200,전공정 장비,naver_mobile_fallback,8930.0,3.12,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,에프에스티,036810,공정부품·소모품,naver_mobile_fallback,28650.0,8.32,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,와이씨켐,112290,소재·케미컬,naver_mobile_fallback,8790.0,5.65,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,샘씨엔에스,252990,테스트·검사·인터페이스,naver_mobile_fallback,13440.0,3.94,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,제우스,079370,전공정 장비,naver_mobile_fallback,12050.0,10.05,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,케이엔제이,272110,공정부품·소모품,naver_mobile_fallback,22900.0,4.33,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,티이엠씨,425040,소재·케미컬,naver_mobile_fallback,11580.0,0.7,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,덕산테코피아,317330,소재·케미컬,naver_mobile_fallback,9100.0,2.71,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
+2026-12-18T00:21:55+09:00,close,20261218,파크시스템스,140860,테스트·검사·인터페이스,naver_mobile_fallback,175600.0,8.66,,,,Primary KIS snapshot missing/stale/incomplete; minimal public-web core fields only
